@@ -249,7 +249,7 @@ def gis_to_pixel(x, y):
     return float(pixel[0]), float(pixel[1])
 
 
-def eta_minutes(distance_m, speed_m_per_min=75):
+def eta_minutes(distance_m, speed_m_per_min=80):
     return max(1, math.ceil(distance_m / speed_m_per_min))
 
 
