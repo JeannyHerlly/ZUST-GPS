@@ -28,7 +28,7 @@ st.markdown(
 html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
 html, body { width:100%; max-width:100%; overflow-x:hidden; }
 .stApp { color: var(--text); background: radial-gradient(ellipse at 82% 0%, #202742 0%, #0c1020 48%); }
-.block-container { width:100%; max-width:2400px; box-sizing:border-box; padding:6rem clamp(2rem, 3vw, 3rem) 2rem; margin-top: 3rem;}
+.block-container { width:100%; max-width:2400px; box-sizing:border-box; padding:2rem clamp(2rem, 3vw, 3rem) 2rem; margin-top: 1rem;}
 .brand { display:flex; align-items:center; gap:14px; min-width:0; margin:44px 0 8px; }
 .brand > div:last-child { min-width:0; }
 .brand-icon { width:48px; height:48px; flex:0 0 48px; display:grid; place-items:center; border-radius:15px;
